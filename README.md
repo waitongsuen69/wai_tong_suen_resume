@@ -48,3 +48,7 @@ Generated files are written to `build/`:
 - `Makefile` is the single build entry point.
 
 Edit resume content in Markdown. Use `.resume-entry` fenced divs for experience and education headers so the shared filter can render them consistently in HTML and PDF.
+
+## Confidentiality
+
+For Cadence experience in every resume variant, use generic technologies and outcomes. Do not include customer names, customer platform or chip identifiers, or specific core or model identifiers. Apply this rule to summaries, experience bullets, and generated previews. After removing identifying details, run `make clean` followed by `make all` to replace older generated artifacts.

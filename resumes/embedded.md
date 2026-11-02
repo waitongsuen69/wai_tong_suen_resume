@@ -7,52 +7,40 @@ description: Embedded systems and SystemC resume for Waiton Suen.
 
 # Summary
 
-Software engineer with experience in C++, Python, and systems-focused development, including virtual platform tooling, model integration, build and validation workflows, and codebase modernization. Worked in Linux-based development environments on large codebases with an emphasis on maintainability, debugging, and reliable engineering workflows.
+C++/SystemC engineer with 3+ years building virtual platforms for ARM-based SoCs. Develops PCIe, USB, and DMA peripheral models, brings up Linux and bare-metal/FreeRTOS software on them, and builds the regression tests that validate them.
 
 # Key Skills
 
-**Programming:** C++, Python, Go\
-**Web & Scripting:** JavaScript\
-**Backend & APIs:** REST API development, input validation, data modeling\
-**Testing & Build:** pytest, CMake, SCons\
-**Tools & Environment:** Git, Docker, Linux/WSL\
-**Systems & Simulation:** SystemC, virtual platform development, register-accurate modeling
+**Programming:** C++, Python\
+**Systems & Protocols:** SystemC, ARM SoCs, PCIe, USB, DMA\
+**Platforms & Tools:** Linux/WSL, bare-metal/FreeRTOS, Git, Docker\
+**Testing & Build:** pytest, CMake, SCons, Jenkins
 
 # Professional Experience
 
-::: {.resume-entry organization="Cadence Design Systems" dates="Jun 2025 - Present" role="Software Engineer" details="C++, Python, SystemC, SCons/CMake, Git, Docker, Linux/WSL, pytest"}
-Developed and integrated C++ software components for hardware simulation and system-level platform workflows, focusing on integration, build and validation workflows, codebase modernization, and internal engineering tooling.
+::: {.resume-entry organization="Cadence Design Systems" dates="Jun 2025 - Present" role="Software Engineer" details="C++, SystemC, Python"}
+Develop C++/SystemC virtual platform components and integration tests.
 
-- Developed and integrated software components in C++ codebases for hardware simulation and platform development workflows.
-- Updated framework components and supporting code to improve compiler compatibility and simulation workflow stability.
-- Improved build reliability and developer workflows by resolving compiler, dependency, and environment compatibility issues.
-- Refactored and organized code in multi-component simulation flows to improve maintainability and debugging efficiency.
-- Migrated legacy repositories and standardized dependency and build configurations across maintained projects.
-- Resolved integration and workflow issues in collaboration with distributed engineering teams.
+- Built a reusable PCIe simulation component and integrated it into a Linux-bootable virtual platform; extended integration tests.
+- Developed USB simulation components running bare-metal/FreeRTOS examples; resolved controller defects during platform bring-up.
+- Restored Linux networking in a virtual platform by tracing packet-processing and descriptor-handling defects; added regression tests for connectivity and data transfer.
+- Raised DMA test coverage: lines **77.5% to 88.7%**, functions **83.6% to 97.5%**.
+- Removed redundant payload copies and staging buffers from USB and storage data paths.
 :::
 
-::: {.resume-entry organization="AKC Code Next" dates="Jul 2025 - Nov 2025" role="Software Engineer" details="Go, MySQL, Docker, React"}
-Contributed to backend development for a live web platform, with a focus on API implementation, access control, data handling, and service reliability across internal and user-facing workflows.
+::: {.resume-entry organization="AKC Code Next" dates="Jul 2025 - Nov 2025" role="Software Engineer, Part-time" details="Go, Node.js, Redis"}
+Built usage-limit and diagnostics features for an AI API platform.
 
-- Built and integrated backend APIs supporting access control, usage limits, and operational product workflows in the production platform.
-- Designed and implemented a user-level sliding-window request limiter with predictable resets, smoothing traffic and reducing peak-hour load.
-- Refined MySQL-backed data models and query flows to improve consistency, correctness, and maintainability in core backend behavior.
-- Strengthened request validation and error handling to reduce invalid-input failures and improve service robustness.
-- Worked across backend services and product integration to support feature delivery and smoother API/UI behavior in production.
+- Built per-user request limits in Go and fixed token accounting so limits matched real usage.
+- Added atomic Redis Lua rule counters and redacted, correlated logs for streaming AI calls.
 :::
 
-::: {.page-break}
-:::
+::: {.resume-entry organization="Australian Semiconductor Technology Company (ASTC)" dates="Mar 2023 - Jun 2025" role="Software Engineer" details="C++, SystemC, Python"}
+Developed and validated register-accurate virtual hardware models for ARM-based SoCs within a proprietary simulation platform.
 
-::: {.resume-entry organization="Australian Semiconductor Technology Company (ASTC)" dates="Mar 2023 - Jun 2025" role="Software Engineer" details="SystemC, C++, SCons/CMake, Jenkins, Git"}
-Developed and validated SystemC virtual hardware models for ARM-based SoCs within a proprietary simulation platform, focusing on functional accuracy and register-level fidelity.
-
-- Integrated and validated 50+ IP and subsystem models across communication, memory, security, and timing domains for reusable virtual platform configurations.
-- Enhanced register-accurate models to improve correctness, regression coverage, and maintainability across platform integration work.
-- Migrated 3+ legacy codebases to updated source-control and build workflows, restoring broken development environments through dependency and compatibility fixes.
-- Resolved build and integration issues across Linux and Windows environments, improving developer workflow reliability.
-- Refactored legacy interfaces in shared model code to improve reuse, consistency, and long-term maintainability.
-- Produced technical documentation and automation scripts to streamline model integration and validation workflows.
+- Integrated and validated 50+ IP and subsystem models across communication, memory, security, and timing domains, backed by Python validation scripts and regression tests.
+- Migrated 3+ legacy codebases to updated source-control and build workflows, resolving dependency and compatibility issues across Linux and Windows environments.
+- Refactored shared model interfaces to support reuse across virtual platform configurations.
 :::
 
 # Education
