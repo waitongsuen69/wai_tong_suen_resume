@@ -7,13 +7,26 @@ local function has_class(element, class_name)
   return false
 end
 
+-- Plain Lua tables of inlines work on both old (2.x) and new (3.x) pandoc;
+-- pandoc.Inlines only exists in newer versions.
 local function text_inlines(value)
-  return pandoc.Inlines({ pandoc.Str(value or "") })
+  return { pandoc.Str(value or "") }
 end
 
+-- Escape LaTeX special characters. Uses pandoc.write when available
+-- (pandoc >= 2.17) and a manual escape otherwise (e.g. pandoc 2.9).
+local latex_escapes = {
+  ["\\"] = "\\textbackslash{}", ["{"] = "\\{", ["}"] = "\\}",
+  ["$"] = "\\$", ["&"] = "\\&", ["#"] = "\\#", ["_"] = "\\_",
+  ["%"] = "\\%", ["~"] = "\\textasciitilde{}", ["^"] = "\\textasciicircum{}",
+}
+
 local function latex_text(value)
-  local document = pandoc.Pandoc({ pandoc.Plain(text_inlines(value)) })
-  return pandoc.write(document, "latex"):gsub("%s+$", "")
+  if pandoc.write then
+    local document = pandoc.Pandoc({ pandoc.Plain(text_inlines(value)) })
+    return (pandoc.write(document, "latex"):gsub("%s+$", ""))
+  end
+  return ((value or ""):gsub("[\\{}$&#_%%~^]", latex_escapes))
 end
 
 local function html_entry_header(element)

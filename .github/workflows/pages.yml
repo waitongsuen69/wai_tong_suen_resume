@@ -25,7 +25,7 @@ jobs:
       - name: Install Pandoc and LuaLaTeX
         run: |
           sudo apt-get update
-          sudo apt-get install --yes pandoc texlive-luatex texlive-latex-extra texlive-fonts-recommended
+          sudo apt-get install --yes pandoc texlive-xetex texlive-luatex texlive-latex-extra texlive-fonts-recommended
 
       - name: Build website and PDFs
         run: make all
@@ -37,6 +37,7 @@ jobs:
           path: |
             build/resume-software.pdf
             build/resume-embedded.pdf
+            build/resume-ai.pdf
           retention-days: 90
 
       - name: Set up Pages

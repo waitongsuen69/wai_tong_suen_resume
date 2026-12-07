@@ -7,7 +7,10 @@
 \usepackage{microtype}
 \usepackage{titlesec}
 
-\setmainfont{TeX Gyre Heros}
+% TeX Gyre Heros is bundled in fonts/ (GUST Font License) so the build does not
+% depend on which TeX distribution or system fonts are installed. Works with
+% XeLaTeX and LuaLaTeX on macOS and Linux; run pandoc/make from the repo root.
+\setmainfont{texgyreheros}[Path=fonts/, Extension=.otf, UprightFont=*-regular, BoldFont=*-bold, ItalicFont=*-italic, BoldItalicFont=*-bolditalic]
 \pagestyle{empty}
 \raggedright
 \setlength{\parindent}{0pt}

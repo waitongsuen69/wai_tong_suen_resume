@@ -1,7 +1,7 @@
 ---
 pagetitle: Waiton Suen - Resume
 landing: true
-description: Software and embedded systems resume versions for Waiton Suen.
+description: Software, embedded systems, and AI-fluent resume versions for Waiton Suen.
 ---
 
 # Choose a resume
@@ -23,5 +23,12 @@ Backend services, APIs, production web platforms, and systems-level software.
 C++, SystemC, virtual platforms, hardware simulation, and validation workflows.
 
 [View online](embedded.html){.button} [Download PDF](resume-embedded.pdf){.button .button-primary}
+:::
+::: {.version-card}
+## AI-Fluent Software Engineering
+
+AI-assisted development, LLM API platform work, and verified, test-backed delivery.
+
+[View online](ai.html){.button} [Download PDF](resume-ai.pdf){.button .button-primary}
 :::
 :::

@@ -15,3 +15,6 @@ __pycache__/
 # Local assistant instructions
 AGENTS.md
 CLAUDE.md
+
+# Job-search records (personal info)
+/auto_application/
