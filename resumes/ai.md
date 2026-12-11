@@ -16,7 +16,8 @@ Software engineer with 3+ years across C++ systems and Go/Node.js backend servic
 **AI & LLM:** Claude Code, Codex, GitHub Copilot, AI-assisted code review, streaming LLM API services, token accounting\
 **Languages:** Go, C++, Python, JavaScript\
 **Backend & Data:** Node.js, REST APIs, React, Vue, MySQL, Redis\
-**Engineering:** Linux, Docker, Git, CMake, Jenkins CI, SystemC, pytest, regression testing
+**Engineering:** Linux, Docker, Git, CMake, Jenkins CI, SystemC, pytest\
+**Testing:** regression and conformance suites, spec-traced tests, coverage analysis
 
 # Professional Experience
 
@@ -31,14 +32,17 @@ AI API platform serving streaming LLM requests for ~**2,000 users**; **19 of 23*
 :::
 
 ::: {.resume-entry organization="Cadence Design Systems (formerly ASTC)" dates="Mar 2023 - Present" role="Software Engineer" details="C++, Python, SystemC"}
-Joined Australian Semiconductor Technology Company (ASTC) in 2023; ASTC was acquired by Cadence in 2025 and the role continued with the same team.
+Joined Australian Semiconductor Technology Company (ASTC) in 2023; ASTC was acquired by Cadence in 2025 and the role continued with the same team. Develop C++/Python virtual platform software, using LLM-based tools for spec extraction, coding and review.
 
-- Traced a Linux networking failure on a virtual platform to packet-processing and descriptor-handling defects; fixed them and added connectivity and data-transfer regression tests.
-- Built PCIe and USB simulation components that run Linux and bare-metal/FreeRTOS software, and extended the platform's integration test suite.
-- Raised DMA test coverage: lines **77.5% to 88.7%**, functions **83.6% to 97.5%**.
-- Built Python validation scripts and regression tests to integrate and verify 50+ C++ simulation components across communication, memory, security, and timing domains.
-- Migrated 3+ legacy codebases to updated source-control, build, and CI configurations, resolving dependency and compatibility issues across Linux and Windows.
-- Refactored shared C++ interfaces for reuse across platform configurations.
+- Ported a vision SoC SDK's OpenVX host emulation to a new major version so a deep-learning inference demo runs end to end on a virtual platform: replaced ~25 linked libraries with one build target, fixed host/guest memory-boundary bugs, and packaged a one-script reproducible build.
+- Built a 39k-test conformance harness for the emulated vision API with expected-count baselines, automatic recovery and parallel test groups, and documented remaining failures for the next owner.
+- Built a PCIe 6.4 root-complex model from a 2,000+ page spec, using an LLM pipeline to extract registers and requirements and ~147 spec-traced tests to verify the result; Linux detects an NVMe drive through it with MSI-X interrupts.
+- Took over a stalled Linux networking bug cluster and turned a tester's prototype fixes into tested production fixes across command handling, register access and TX/RX paths, restoring ping, wget and SSH in under 3 weeks.
+- Learned USB from scratch and in 7 weeks shipped device components that unmodified Linux drivers recognise; redesigned a shared C++ interface, with mocks and tests, to fix a bug spanning other teams' code.
+- Drove a platform release months behind master across 4 tightly coupled repositories, integrating four colleagues' work and fixing CI out-of-memory failures.
+- Turned a four-sentence requirement into an agreed scope and acceptance test before building, and kept follow-up suggestions in separate tickets instead of growing the change.
+- Split cross-repository features into slices (device model, controller fix, integration test) that merged together, so dependent tests never broke, and tracked deferred items as tickets with a recorded reason.
+- Built Python validation scripts and regression tests for 50+ C++ simulation components, and migrated 3+ legacy codebases to updated build and CI workflows.
 :::
 
 # Education
